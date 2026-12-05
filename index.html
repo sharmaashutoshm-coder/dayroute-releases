@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="theme-color" content="#ECEFF4">
+<script>
+/* light or dark before the first paint (the in-app choice, else the device's setting): see src/theme.ts */
+(function () {
+  var m = null; try { m = localStorage.getItem("dr-theme"); } catch (e) {}
+  var d = m === "dark" || (m !== "light" && matchMedia("(prefers-color-scheme: dark)").matches);
+  document.documentElement.dataset.theme = d ? "dark" : "light";
+  document.querySelector('meta[name="theme-color"]').setAttribute("content", d ? "#0F131A" : "#ECEFF4");
+})();
+</script>
+<meta name="description" content="DayRoute: plan work, habits, money and more, together.">
+<title>DayRoute</title>
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="./manifest.webmanifest">
+<!-- iPhone/iPad: added to the Home Screen, DayRoute opens on its own without Safari's bars (see manifest.webmanifest too) -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="DayRoute">
+<meta name="application-name" content="DayRoute">
+  <script type="module" crossorigin src="./assets/index-DvqB5-Pe.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BUCay1qh.css">
+</head>
+<body>
+<div id="root"></div>
+</body>
+</html>
